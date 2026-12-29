@@ -10,7 +10,7 @@ This repository contains code and resources for **kakashi-hatake00**.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/kakashi-hatake070/kakashi-hatake00.git
+   git clone https://github.com/kakashi-hatake070/profile-config-notes.git
    ```
 2. Open the folder and run project-specific files/instructions.
 
